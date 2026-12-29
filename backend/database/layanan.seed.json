@@ -1,0 +1,73 @@
+[
+  {
+    "slug": "pentest",
+    "judul": "Penetration Testing",
+    "ringkas": "Simulasi serangan untuk menemukan celah sebelum peretas.",
+    "isi": "Tim ethical hacker kami menguji aplikasi web, jaringan, dan infrastruktur Anda dengan metode yang sama seperti penyerang sungguhan, lalu memberikan laporan celah beserta rekomendasi perbaikannya.",
+    "poin": [
+      "Web & mobile app testing",
+      "Network & wireless testing",
+      "Laporan teknis + ringkasan eksekutif",
+      "Retest setelah perbaikan"
+    ]
+  },
+  {
+    "slug": "soc",
+    "judul": "Security Monitoring (SOC)",
+    "ringkas": "Pemantauan ancaman nonstop oleh analis keamanan.",
+    "isi": "Security Operations Center kami memantau log dan lalu lintas jaringan secara real-time, mendeteksi aktivitas mencurigakan, dan memberi peringatan sebelum menjadi insiden.",
+    "poin": [
+      "Pemantauan 24/7",
+      "Deteksi anomali berbasis SIEM",
+      "Peringatan dini real-time",
+      "Laporan bulanan"
+    ]
+  },
+  {
+    "slug": "ir",
+    "judul": "Incident Response",
+    "ringkas": "Penanganan cepat saat terjadi serangan atau kebocoran data.",
+    "isi": "Saat insiden terjadi, tim tanggap darurat kami membatasi dampak, membersihkan sistem, memulihkan layanan, dan menyusun analisis penyebab agar kejadian tidak terulang.",
+    "poin": [
+      "Respons kurang dari 1 jam",
+      "Digital forensics",
+      "Pemulihan sistem & data",
+      "Analisis akar masalah"
+    ]
+  },
+  {
+    "slug": "audit",
+    "judul": "Audit & Kepatuhan",
+    "ringkas": "Penilaian keamanan sesuai standar dan regulasi.",
+    "isi": "Kami menilai kebijakan, proses, dan teknologi Anda terhadap standar keamanan informasi, lalu membantu menyusun roadmap perbaikan hingga siap sertifikasi.",
+    "poin": [
+      "Penyusunan kebijakan keamanan",
+      "Penilaian risiko",
+      "Pendampingan sertifikasi"
+    ]
+  },
+  {
+    "slug": "training",
+    "judul": "Security Awareness",
+    "ringkas": "Pelatihan karyawan agar tidak menjadi celah keamanan.",
+    "isi": "Faktor manusia adalah titik lemah terbesar. Kami menyelenggarakan pelatihan dan simulasi phishing agar karyawan mampu mengenali dan melaporkan ancaman.",
+    "poin": [
+      "Simulasi phishing",
+      "Workshop interaktif",
+      "Modul e-learning",
+      "Pengukuran tingkat kesadaran"
+    ]
+  },
+  {
+    "slug": "cloud",
+    "judul": "Cloud Security",
+    "ringkas": "Amankan data dan aplikasi di AWS, Azure, dan GCP.",
+    "isi": "Kami meninjau konfigurasi cloud, mengatur kontrol akses, enkripsi, dan pemantauan agar migrasi dan operasional cloud Anda tetap aman.",
+    "poin": [
+      "Review konfigurasi cloud",
+      "Manajemen identitas & akses",
+      "Enkripsi data",
+      "Monitoring multi-cloud"
+    ]
+  }
+]
